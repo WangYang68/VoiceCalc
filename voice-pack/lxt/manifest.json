@@ -1,0 +1,293 @@
+{
+  "voice": "iFLYTEK 超拟人语音合成（x5_lingxiaotang_flow，40 片段同一音色）",
+  "format": "WAV 22050 Hz / 16 bit / mono，统一 -22 dBFS RMS，原生正常语速",
+  "attribution": {
+    "name": "iFLYTEK 超拟人语音合成（x5_lingxiaotang_flow）",
+    "author": "科大讯飞开放平台（超拟人语音合成）",
+    "license": "讯飞开放平台服务条款（API 一次性离线生成，运行时不依赖网络）",
+    "url": "https://www.xfyun.cn/doc/spark/super%20smart-tts.html",
+    "note": "40 个片段全部由 x5_lingxiaotang_flow 生成，22050 Hz / 16 bit 单声道 WAV，统一 -22 dBFS RMS。"
+  },
+  "clips": {
+    "d2": {
+      "file": "d2.wav",
+      "text": "二",
+      "sec": 0.273,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "d3": {
+      "file": "d3.wav",
+      "text": "三",
+      "sec": 0.233,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "d1": {
+      "file": "d1.wav",
+      "text": "一",
+      "sec": 0.223,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "d0": {
+      "file": "d0.wav",
+      "text": "零",
+      "sec": 0.333,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "d6": {
+      "file": "d6.wav",
+      "text": "六",
+      "sec": 0.253,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "d4": {
+      "file": "d4.wav",
+      "text": "四",
+      "sec": 0.293,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "d7": {
+      "file": "d7.wav",
+      "text": "七",
+      "sec": 0.283,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "d5": {
+      "file": "d5.wav",
+      "text": "五",
+      "sec": 0.343,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "d8": {
+      "file": "d8.wav",
+      "text": "八",
+      "sec": 0.233,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "d9": {
+      "file": "d9.wav",
+      "text": "九",
+      "sec": 0.343,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "point": {
+      "file": "point.wav",
+      "text": "点",
+      "sec": 0.353,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "minus": {
+      "file": "minus.wav",
+      "text": "负",
+      "sec": 0.253,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "ten": {
+      "file": "ten.wav",
+      "text": "十",
+      "sec": 0.393,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "thousand": {
+      "file": "thousand.wav",
+      "text": "千",
+      "sec": 0.283,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "wan": {
+      "file": "wan.wav",
+      "text": "万",
+      "sec": 0.453,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "hundred": {
+      "file": "hundred.wav",
+      "text": "百",
+      "sec": 0.433,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "yi": {
+      "file": "yi.wav",
+      "text": "亿",
+      "sec": 0.303,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "plus": {
+      "file": "plus.wav",
+      "text": "加",
+      "sec": 0.353,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "de": {
+      "file": "de.wav",
+      "text": "的",
+      "sec": 0.144,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "percent": {
+      "file": "percent.wav",
+      "text": "百分之",
+      "sec": 0.812,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "minus_op": {
+      "file": "minus_op.wav",
+      "text": "减",
+      "sec": 0.433,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "times": {
+      "file": "times.wav",
+      "text": "乘",
+      "sec": 0.413,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "equals": {
+      "file": "equals.wav",
+      "text": "等于",
+      "sec": 0.453,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "divide": {
+      "file": "divide.wav",
+      "text": "除以",
+      "sec": 0.722,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "lparen": {
+      "file": "lparen.wav",
+      "text": "括号",
+      "sec": 0.383,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "rparen": {
+      "file": "rparen.wav",
+      "text": "括号",
+      "sec": 0.383,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "sqrt": {
+      "file": "sqrt.wav",
+      "text": "根号",
+      "sec": 0.443,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "power": {
+      "file": "power.wav",
+      "text": "次方",
+      "sec": 0.623,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "pi": {
+      "file": "pi.wav",
+      "text": "圆周率",
+      "sec": 0.593,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "factorial": {
+      "file": "factorial.wav",
+      "text": "阶乘",
+      "sec": 0.543,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "clear": {
+      "file": "clear.wav",
+      "text": "清除",
+      "sec": 0.553,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "pct": {
+      "file": "pct.wav",
+      "text": "百分比",
+      "sec": 1.121,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "back": {
+      "file": "back.wav",
+      "text": "退格",
+      "sec": 0.433,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "sign": {
+      "file": "sign.wav",
+      "text": "变号",
+      "sec": 0.483,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "result_is": {
+      "file": "result_is.wav",
+      "text": "结果是",
+      "sec": 0.563,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "tts_on": {
+      "file": "tts_on.wav",
+      "text": "语音播报已开启",
+      "sec": 1.361,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "tts_off": {
+      "file": "tts_off.wav",
+      "text": "语音播报已关闭",
+      "sec": 1.181,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "cleared": {
+      "file": "cleared.wav",
+      "text": "已清除",
+      "sec": 0.712,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "copied": {
+      "file": "copied.wav",
+      "text": "已复制结果",
+      "sec": 0.872,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    },
+    "error": {
+      "file": "error.wav",
+      "text": "算式有误",
+      "sec": 0.672,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_lingxiaotang_flow"
+    }
+  }
+}

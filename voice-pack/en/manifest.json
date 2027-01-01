@@ -1,0 +1,404 @@
+{
+  "voice": "iFLYTEK 超拟人语音合成（x5_EnUs_Grant_flow，英文片段同一音色）",
+  "format": "WAV 22050 Hz / 16 bit / mono，统一 -22 dBFS RMS",
+  "attribution": {
+    "name": "iFLYTEK 超拟人语音合成（x5_EnUs_Grant_flow）",
+    "author": "科大讯飞开放平台（超拟人语音合成）",
+    "license": "讯飞开放平台服务条款（API 一次性离线生成，运行时不依赖网络）",
+    "url": "https://www.xfyun.cn/doc/spark/super%20smart-tts.html"
+  },
+  "clips": {
+    "d2": {
+      "file": "d2.wav",
+      "text": "two",
+      "sec": 0.313,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "d3": {
+      "file": "d3.wav",
+      "text": "three",
+      "sec": 0.253,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "d1": {
+      "file": "d1.wav",
+      "text": "one",
+      "sec": 0.253,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "d0": {
+      "file": "d0.wav",
+      "text": "zero",
+      "sec": 0.463,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "d4": {
+      "file": "d4.wav",
+      "text": "four",
+      "sec": 0.214,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "d5": {
+      "file": "d5.wav",
+      "text": "five",
+      "sec": 0.263,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "d6": {
+      "file": "d6.wav",
+      "text": "six",
+      "sec": 0.463,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "d7": {
+      "file": "d7.wav",
+      "text": "seven",
+      "sec": 0.313,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "d9": {
+      "file": "d9.wav",
+      "text": "nine",
+      "sec": 0.343,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "d8": {
+      "file": "d8.wav",
+      "text": "eight",
+      "sec": 0.393,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "point": {
+      "file": "point.wav",
+      "text": "point",
+      "sec": 0.343,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "plus": {
+      "file": "plus.wav",
+      "text": "plus",
+      "sec": 0.443,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "minus": {
+      "file": "minus.wav",
+      "text": "negative",
+      "sec": 0.403,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "minus_op": {
+      "file": "minus_op.wav",
+      "text": "minus",
+      "sec": 0.593,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "hundred": {
+      "file": "hundred.wav",
+      "text": "hundred",
+      "sec": 0.313,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "ten": {
+      "file": "ten.wav",
+      "text": "ten",
+      "sec": 0.373,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "million": {
+      "file": "million.wav",
+      "text": "million",
+      "sec": 0.463,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "thousand": {
+      "file": "thousand.wav",
+      "text": "thousand",
+      "sec": 0.383,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "billion": {
+      "file": "billion.wav",
+      "text": "billion",
+      "sec": 0.353,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "e11": {
+      "file": "e11.wav",
+      "text": "eleven",
+      "sec": 0.393,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "e12": {
+      "file": "e12.wav",
+      "text": "twelve",
+      "sec": 0.243,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "e13": {
+      "file": "e13.wav",
+      "text": "thirteen",
+      "sec": 0.493,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "e14": {
+      "file": "e14.wav",
+      "text": "fourteen",
+      "sec": 0.543,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "e15": {
+      "file": "e15.wav",
+      "text": "fifteen",
+      "sec": 0.603,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "e17": {
+      "file": "e17.wav",
+      "text": "seventeen",
+      "sec": 0.672,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "e16": {
+      "file": "e16.wav",
+      "text": "sixteen",
+      "sec": 0.653,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "e18": {
+      "file": "e18.wav",
+      "text": "eighteen",
+      "sec": 0.493,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "e19": {
+      "file": "e19.wav",
+      "text": "nineteen",
+      "sec": 0.623,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "t30": {
+      "file": "t30.wav",
+      "text": "thirty",
+      "sec": 0.243,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "t20": {
+      "file": "t20.wav",
+      "text": "twenty",
+      "sec": 0.233,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "t40": {
+      "file": "t40.wav",
+      "text": "forty",
+      "sec": 0.273,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "t50": {
+      "file": "t50.wav",
+      "text": "fifty",
+      "sec": 0.393,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "t70": {
+      "file": "t70.wav",
+      "text": "seventy",
+      "sec": 0.443,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "t60": {
+      "file": "t60.wav",
+      "text": "sixty",
+      "sec": 0.483,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "t80": {
+      "file": "t80.wav",
+      "text": "eighty",
+      "sec": 0.333,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "t90": {
+      "file": "t90.wav",
+      "text": "ninety",
+      "sec": 0.413,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "percent": {
+      "file": "percent.wav",
+      "text": "percent",
+      "sec": 0.523,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "pct": {
+      "file": "pct.wav",
+      "text": "percent",
+      "sec": 0.523,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "times": {
+      "file": "times.wav",
+      "text": "times",
+      "sec": 0.573,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "divide": {
+      "file": "divide.wav",
+      "text": "divided by",
+      "sec": 0.692,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "equals": {
+      "file": "equals.wav",
+      "text": "equals",
+      "sec": 0.623,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "lparen": {
+      "file": "lparen.wav",
+      "text": "open parenthesis",
+      "sec": 1.151,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "rparen": {
+      "file": "rparen.wav",
+      "text": "close parenthesis",
+      "sec": 1.151,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "power": {
+      "file": "power.wav",
+      "text": "to the power of",
+      "sec": 0.633,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "sqrt": {
+      "file": "sqrt.wav",
+      "text": "square root of",
+      "sec": 0.962,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "pi": {
+      "file": "pi.wav",
+      "text": "pi",
+      "sec": 0.303,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "factorial": {
+      "file": "factorial.wav",
+      "text": "factorial",
+      "sec": 0.563,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "clear": {
+      "file": "clear.wav",
+      "text": "clear",
+      "sec": 0.204,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "back": {
+      "file": "back.wav",
+      "text": "delete",
+      "sec": 0.333,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "sign": {
+      "file": "sign.wav",
+      "text": "negate",
+      "sec": 0.373,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "result_is": {
+      "file": "result_is.wav",
+      "text": "the result is",
+      "sec": 0.812,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "tts_on": {
+      "file": "tts_on.wav",
+      "text": "voice enabled",
+      "sec": 0.613,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "tts_off": {
+      "file": "tts_off.wav",
+      "text": "voice disabled",
+      "sec": 0.822,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "cleared": {
+      "file": "cleared.wav",
+      "text": "cleared",
+      "sec": 0.233,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "copied": {
+      "file": "copied.wav",
+      "text": "copied",
+      "sec": 0.343,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    },
+    "error": {
+      "file": "error.wav",
+      "text": "invalid expression",
+      "sec": 1.042,
+      "source": "xfyun super-smart-tts",
+      "speaker": "x5_EnUs_Grant_flow"
+    }
+  }
+}

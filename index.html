@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="声算：支持中文语音输入的安全在线计算器，可说算式、识别百分比与中文数字，并提供键盘与文字输入。" />
+  <meta name="theme-color" content="#0b1020" />
+  <title>声算 · 在线语音计算器</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient ambient-a" aria-hidden="true"></div>
+  <div class="ambient ambient-b" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none">
+          <rect x="12" y="5" width="8" height="14" rx="4" stroke="currentColor" stroke-width="2.2" />
+          <path d="M8.5 15.5a7.5 7.5 0 0 0 15 0M16 23v4M11.5 27h9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+        </svg>
+      </div>
+      <div class="brand-text">
+        <h1>声算 <span>VoiceCalc</span></h1>
+        <p data-i18n="tagline">说出口算，即刻得到结果</p>
+      </div>
+    </div>
+
+    <div class="top-actions">
+      <label class="select-wrap" data-i18n-title="langTitle" title="语音识别语言">
+        <span data-i18n="langLabel">识别语言</span>
+        <select id="langSelect" aria-label="语音识别语言">
+          <option value="zh-CN" data-i18n="optZh">中文（普通话）</option>
+          <option value="en-US" data-i18n="optEn">English (US)</option>
+        </select>
+      </label>
+      <label class="select-wrap" data-i18n-title="voiceTitle" title="播报音色（讯飞超拟人）">
+        <span data-i18n="voiceLabel">音色</span>
+        <select id="voiceSelect" aria-label="播报音色"></select>
+      </label>
+      <button id="soundToggle" class="icon-btn" type="button" aria-pressed="true" data-i18n-title="soundTitle" title="按键提示音（播报关闭时生效）">音效 开</button>
+      <button id="speakToggle" class="icon-btn" type="button" aria-pressed="true" data-i18n-title="speakTitle" title="朗读计算过程与结果">播报 开</button>
+      <button id="hotkeyBtn" class="icon-btn" type="button" data-i18n-title="hotkeyTitle" title="配置快捷键（当前支持：语音识别）">快捷键</button>
+      <button id="asrConfigBtn" class="icon-btn" type="button" data-i18n="configBtn" data-i18n-title="configTitle" title="语音识别配置（讯飞听写）">识别配置</button>
+      <button id="themeToggle" class="icon-btn" type="button" data-i18n-title="themeTitle" title="切换深浅主题">浅色</button>
+    </div>
+  </header>
+
+  <div id="compatBanner" class="compat-banner" hidden></div>
+
+  <main class="layout">
+    <section class="card calc-panel" id="calcPanel" aria-label="计算器">
+      <div class="status-row">
+        <div class="status-indicator">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="statusText">语音就绪</span>
+        </div>
+        <div class="wave" id="wave" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+
+      <div class="display" aria-live="polite">
+        <div class="display-expression" id="expressionDisplay">0</div>
+        <div class="display-result" id="resultDisplay">0</div>
+        <div class="display-error" id="errorDisplay" hidden></div>
+      </div>
+
+      <div class="transcript-box">
+        <span class="transcript-label" id="transcriptLabel">提示</span>
+        <span class="transcript-text" id="transcriptText">点击下方麦克风，试试说「一百二十三加四百五十六」</span>
+      </div>
+
+      <div class="mic-area">
+        <button id="micButton" class="mic-button" type="button" aria-pressed="false" aria-label="开始语音输入">
+          <span class="mic-ring" aria-hidden="true"></span>
+          <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect x="12" y="5" width="8" height="14" rx="4" stroke="currentColor" stroke-width="2.4" />
+            <path d="M8.5 15.5a7.5 7.5 0 0 0 15 0M16 23v4M11.5 27h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+          </svg>
+        </button>
+        <span class="mic-hint" id="micHint" data-i18n="micHint">点击开始语音输入 · 快捷键 Alt + M</span>
+      </div>
+
+      <form id="manualForm" class="manual-input" autocomplete="off">
+        <input id="manualInput" type="text" inputmode="text" spellcheck="false"
+               placeholder="也可直接输入算式，如 128×0.85+36" data-i18n-ph="manualPh" aria-label="手动输入算式" />
+        <button type="submit" class="calc-submit" data-i18n="calc">计算</button>
+      </form>
+
+      <div class="keypad" id="keypad">
+        <button type="button" data-key="AC" class="key key-fn">AC</button>
+        <button type="button" data-key="BACK" class="key key-fn">⌫</button>
+        <button type="button" data-key="%" class="key key-fn">%</button>
+        <button type="button" data-key="/" class="key key-op">÷</button>
+
+        <button type="button" data-key="7" class="key">7</button>
+        <button type="button" data-key="8" class="key">8</button>
+        <button type="button" data-key="9" class="key">9</button>
+        <button type="button" data-key="*" class="key key-op">×</button>
+
+        <button type="button" data-key="4" class="key">4</button>
+        <button type="button" data-key="5" class="key">5</button>
+        <button type="button" data-key="6" class="key">6</button>
+        <button type="button" data-key="-" class="key key-op">−</button>
+
+        <button type="button" data-key="1" class="key">1</button>
+        <button type="button" data-key="2" class="key">2</button>
+        <button type="button" data-key="3" class="key">3</button>
+        <button type="button" data-key="+" class="key key-op">+</button>
+
+        <button type="button" data-key="SIGN" class="key key-fn">±</button>
+        <button type="button" data-key="0" class="key">0</button>
+        <button type="button" data-key="." class="key">.</button>
+        <button type="button" data-key="=" class="key key-eq">=</button>
+      </div>
+
+      <div class="sci-row" id="sciRow" hidden>
+        <button type="button" data-key="(" class="key key-fn">(</button>
+        <button type="button" data-key=")" class="key key-fn">)</button>
+        <button type="button" data-key="^" class="key key-op">xʸ</button>
+        <button type="button" data-key="sqrt(" class="key key-fn">√</button>
+        <button type="button" data-key="π" class="key key-fn">π</button>
+        <button type="button" data-key="!" class="key key-fn">n!</button>
+      </div>
+      <button id="sciToggle" class="sci-toggle" type="button" aria-expanded="false">展开科学按键 ▾</button>
+    </section>
+
+    <aside class="side-panel">
+      <section class="card examples-card">
+        <div class="card-title">
+          <h2 data-i18n="examplesTitle">试试这样说</h2>
+          <span data-i18n="examplesSub">点击自动计算</span>
+        </div>
+        <div class="chips" id="exampleChips"></div>
+      </section>
+
+      <section class="card history-card">
+        <div class="card-title">
+          <h2 data-i18n="historyTitle">历史记录</h2>
+          <button id="clearHistory" class="text-btn" type="button" data-i18n="clearHistory">清空</button>
+        </div>
+        <ul id="historyList" class="history-list"></ul>
+        <p id="historyEmpty" class="empty-state" data-i18n="historyEmpty">暂无记录，完成一次计算后会自动保存在本机</p>
+      </section>
+
+      <section class="card help-card">
+        <h2 data-i18n="helpTitle">支持的说法</h2>
+        <ul class="help-list">
+          <li data-i18n="help1"><strong>四则运算</strong>：一百二十三加四百五十六、二点五除以零点五</li>
+          <li data-i18n="help2"><strong>百分比</strong>：八百的百分之二十、二百加百分之二十</li>
+          <li data-i18n="help3"><strong>幂与开方</strong>：五的平方、二的三次方、根号一百四十四</li>
+          <li data-i18n="help4"><strong>括号与指令</strong>：括号一加二括号乘以三、清空、退格、复制结果</li>
+          <li data-i18n="help5"><strong>全程语音</strong>：按键即时朗读数字与运算符，提交时朗读「等于 结果」；默认调用根目录 <code>voice-pack/</code> 统一 WAV 语音包（讯飞超拟人音色，可切换），无需系统 TTS，运行 <code>tts_server.py</code> 可启用整句自然合成</li>
+        </ul>
+        <p class="privacy-note" data-i18n="privacy2">语音素材：4 套音色各 40 个片段，全部由讯飞超拟人语音合成离线生成（聆飞逸 / 聆小璇 / 聆玉昭 / 聆小糖，22050 Hz WAV、统一响度），详见 <code>voice-pack/&lt;音色&gt;/manifest.json</code>。</p>
+      </section>
+    </aside>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <div id="configMask" class="modal-mask" hidden>
+    <div class="modal card" role="dialog" aria-modal="true" aria-labelledby="configTitleEl">
+      <h3 id="configTitleEl" data-i18n="configTitle">语音识别配置</h3>
+      <div class="guide" data-i18n="asrGuide">
+        <strong>接入讯飞语音听写（免费，每天 500 次，国内网络直连可用）</strong>
+        <ol>
+          <li>打开 <a href="https://console.xfyun.cn/services/iat" target="_blank" rel="noopener">讯飞控制台 · 语音听写</a>，确认服务已开通（大模型版见下方引擎选择）</li>
+          <li>到 <a href="https://console.xfyun.cn/app/myapp" target="_blank" rel="noopener">我的应用</a> 页面复制应用的 <strong>APPID、APIKey、APISecret</strong> 三个值</li>
+          <li>粘贴到下方输入框，点击「保存并测试」，连接成功后即可使用</li>
+        </ol>
+        <p class="guide-note">配置保存在本机服务端（<code>.xfyun_asr.local</code>），不会上传。配置后：浏览器联网识别不可用（如无代理）时会自动改走本地讯飞识别；内置浏览器不支持识别时也可用。</p>
+      </div>
+      <div class="config-row">
+        <label for="asrEngine" data-i18n="asrEngineLabel">识别引擎</label>
+        <select id="asrEngine" class="config-select">
+          <option value="iat" data-i18n="engineIat">讯飞听写（经典）</option>
+          <option value="iat_llm" data-i18n="engineIatLlm">语音听写大模型版（更准，需单独开通）</option>
+          <option value="sf" data-i18n="engineSf">SiliconFlow SenseVoice（免费）</option>
+        </select>
+      </div>
+      <div class="config-row" id="sfKeyRow" hidden>
+        <label for="asrSfKey" data-i18n="sfKeyLabel">SiliconFlow API Key</label>
+        <input id="asrSfKey" type="password" spellcheck="false" autocomplete="off" placeholder="pk- 开头（siliconflow.cn 充值后免费识别）" />
+      </div>
+      <div class="config-row xfyun-row">
+        <label for="asrAppId">APPID</label>
+        <input id="asrAppId" type="text" spellcheck="false" autocomplete="off" placeholder="如 9b0xxxxx" />
+      </div>
+      <div class="config-row xfyun-row">
+        <label for="asrApiKey">APIKey</label>
+        <input id="asrApiKey" type="text" spellcheck="false" autocomplete="off" placeholder="控制台复制，通常 32 位" />
+      </div>
+      <div class="config-row xfyun-row">
+        <label for="asrApiSecret">APISecret</label>
+        <input id="asrApiSecret" type="text" spellcheck="false" autocomplete="off" placeholder="控制台复制，通常 32 位" />
+      </div>
+      <div class="guide llm-guide" data-i18n="llmGuide">
+        <strong>大模型算式解析（可选）：识别文本先经大模型转成标准算式再计算，口误、口语化表达容错更强</strong>
+        <p class="guide-note">填入任意一个 OpenAI 兼容接口（星火 / 豆包 / DeepSeek / 通义 / OpenAI 等）：<code>https://api.deepseek.com/v1</code> 等形式。三项都留空则不启用，识别结果直接走本地解析器。</p>
+      </div>
+      <div class="config-row">
+        <label for="llmBaseUrl" data-i18n="llmBaseUrlLabel">Base URL</label>
+        <input id="llmBaseUrl" type="text" spellcheck="false" autocomplete="off" placeholder="如 https://api.deepseek.com/v1" />
+      </div>
+      <div class="config-row">
+        <label for="llmApiKey">API Key</label>
+        <input id="llmApiKey" type="password" spellcheck="false" autocomplete="off" placeholder="sk-… 或对应平台的 Key" />
+      </div>
+      <div class="config-row">
+        <label for="llmModel" data-i18n="llmModelLabel">模型名</label>
+        <input id="llmModel" type="text" spellcheck="false" autocomplete="off" placeholder="如 deepseek-chat" />
+      </div>
+      <div class="config-actions">
+        <button id="asrSaveBtn" class="calc-submit" type="button" data-i18n="asrSave">保存并测试</button>
+        <button id="configCloseBtn" class="text-btn" type="button" data-i18n="close">关闭</button>
+      </div>
+      <p id="asrStatusLine" class="privacy-note"></p>
+    </div>
+  </div>
+
+  <div id="hotkeyMask" class="modal-mask" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="hotkeyConfigTitle">
+      <h3 id="hotkeyConfigTitle" data-i18n="hotkeyConfigTitle">快捷键配置</h3>
+      <div class="config-row">
+        <label for="hkListen" data-i18n="hotkeyListenLabel">语音识别</label>
+        <input id="hkListen" type="text" readonly spellcheck="false" autocomplete="off" placeholder="点击此处，然后按下快捷键" />
+      </div>
+      <p class="guide-note" data-i18n="hotkeyNote">点击输入框后按下组合键（如 Alt+V、F2）完成录制；「清除」后仅能通过话筒按钮启动识别。后续会在此增加更多可配置快捷键。</p>
+      <div class="config-actions">
+        <button id="hkSaveBtn" class="calc-submit" type="button" data-i18n="hkSave">保存</button>
+        <button id="hkClearBtn" class="text-btn" type="button" data-i18n="hkClear">清除</button>
+        <button id="hkCloseBtn" class="text-btn" type="button" data-i18n="close">关闭</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="calc-engine.js"></script>
+  <script src="voice-parser.js"></script>
+  <script src="voice-pack.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

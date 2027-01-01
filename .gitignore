@@ -1,0 +1,16 @@
+# 密钥与本地配置（绝不提交）
+*.local
+
+# Python
+__pycache__/
+*.pyc
+
+# 测试产物
+*.mp3
+chain_test*.wav
+
+# 本地备份目录（旧版语音包）
+voice-pack-*-backup/
+
+# 工作区数据
+.workbuddy/
